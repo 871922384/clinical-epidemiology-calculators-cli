@@ -44,7 +44,7 @@ jobs:
           clinical-epi engines --json > /tmp/engines.json
           python -c "import json; d=json.load(open('/tmp/engines.json')); assert len(d['engines']) == 6"
           clinical-epi mantel-haenszel --table 12,8,5,25 --table 20,14,18,20 --json > /tmp/mh.json
-          python -c "import json; d=json.load(open('/tmp/mh.json')); assert abs(d['odds_ratio']['estimate'] - 2.3680555555555558) < 1e-9"
+          python -c "import json; d=json.load(open('/tmp/mh.json')); assert abs(d['odds_ratio']['estimate'] - 1040/387) < 1e-9"
           clinical-epi person-time --events1 5 --time1 1000 --events2 3 --time2 1200 --json > /tmp/pt.json
           clinical-epi reproduction-number --r 0.1 --mean-interval 5 --sd-interval 2 --json > /tmp/r0.json
           clinical-epi paf --a 30 --b 70 --c 20 --d 80 --r-code | head -1
