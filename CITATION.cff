@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "clinical-epidemiology-calculators-cli"
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/871922384/clinical-epidemiology-calculators-cli"
+url: "https://github.com/871922384/clinical-epidemiology-calculators-cli"
+abstract: >-
+  Zero-dependency Python command line tools for six core clinical
+  epidemiology calculations: stratified Mantel-Haenszel odds and risk ratios
+  with Robins-Breslow-Greenland intervals, Breslow-Day heterogeneity,
+  direct and indirect age standardisation, person-time incidence densities,
+  population attributable fractions, McNemar paired analysis and
+  Wallinga-Lipsitch reproduction-number conversion. All six engines are
+  numerically cross-checked against R 4.6.1.
+keywords:
+  - epidemiology
+  - biostatistics
+  - Mantel-Haenszel
+  - standardisation
+  - population attributable fraction
+  - McNemar
+  - reproduction number
+authors:
+  - name: "Jikeyan Open Science Contributors"

@@ -1,0 +1,7 @@
+include LICENSE
+include README.md
+include CITATION.cff
+include pyproject.toml
+recursive-include src/clinical_epi_cli *.py py.typed
+recursive-include tests *.py *.json
+recursive-include examples *.R
